@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Mom | Mommies Jawn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO / WELCOME SECTION -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="era-tag">THE REPUTATION &amp; BLEED GREEN EDITION</p>
+      <h1>For Mom</h1>
+      <p class="subtitle">
+        A small corner of the internet built just for you—filled with your favorite things, 
+        good memories, and a reminder of how much you're loved.
+      </p>
+      <div class="badges">
+        <span class="badge eagles-badge">🦅 Fly Eagles Fly</span>
+        <span class="badge rep-badge">🐍 Reputation Era</span>
+        <span class="badge song-badge">🎸 Mom &amp; Dad's Song</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- SPECIAL TRIBUTE: PARENTS' WEDDING SONG ("EVERLONG") -->
+    <section class="card wedding-tribute">
+      <div class="section-header">
+        <span class="kicker">MOM &amp; DAD'S WEDDING SONG</span>
+        <h2>"Everlong" — Foo Fighters</h2>
+      </div>
+      <p class="tribute-note">
+        The song from Mom &amp; Dad's wedding day. Hit play below and listen right here while you scroll.
+      </p>
+      <blockquote class="lyric-box">
+        "And I wonder, when I sing along with you / If everything could ever feel this real forever / 
+        If anything could ever be this good again."
+      </blockquote>
+
+      <!-- FIXED EMBEDDED YOUTUBE PLAYER -->
+      <div class="video-embed-container">
+        <iframe 
+          src="https://www.youtube.com/embed/eBG7P-K-r1Y" 
+          title="Foo Fighters - Everlong" 
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <!-- HER FAVORITES: TAYLOR SWIFT (REPUTATION) & EAGLES -->
+    <section class="grid-two">
+      <!-- Taylor Swift Card -->
+      <div class="card rep-card">
+        <div class="section-header">
+          <span class="kicker">CURRENT OBSESSION</span>
+          <h2>🐍 Taylor Swift: Reputation Era</h2>
+        </div>
+        <p>
+          <em>"Look What You Made Me Do"</em> — Strong, unapologetic, and rising back up 
+          even when things feel heavy.
+        </p>
+        <ul class="fav-list">
+          <li><strong>The Vibe:</strong> Dark newspaper print, black &amp; silver, unstoppable energy.</li>
+          <li><strong>Anthem:</strong> Look What You Made Me Do / ...Ready For It? / Delicate</li>
+          <li><strong>Reminder:</strong> You're stronger than every hard day you've faced this year.</li>
+        </ul>
+      </div>
+
+      <!-- Philadelphia Eagles Card -->
+      <div class="card eagles-card">
+        <div class="section-header">
+          <span class="kicker">GAME DAY</span>
+          <h2>🦅 Philadelphia Eagles</h2>
+        </div>
+        <p>
+          Midnight green through and through. Whether it's Sunday kickoff or repping Philly pride, 
+          nobody cheers harder.
+        </p>
+        <ul class="fav-list">
+          <li><strong>Colors:</strong> Midnight Green, Silver &amp; Black</li>
+          <li><strong>Chant:</strong> Fly, Eagles, Fly!</li>
+          <li><strong>Next Goal:</strong> More game days and good times together.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MEMORIES GALLERY (READY FOR YOUR PHOTOS) -->
+    <section class="card memories-section">
+      <div class="section-header">
+        <span class="kicker">THROUGH THE YEARS</span>
+        <h2>Our Favorite Memories</h2>
+        <p class="helper-text">
+          (Drop your chosen photos into the <code>images</code> folder named <code>photo1.jpg</code>, 
+          <code>photo2.jpg</code>, and <code>photo3.jpg</code> and they will automatically appear here.)
+        </p>
+      </div>
+
+      <div class="photo-grid">
+        <!-- Photo Slot 1 -->
+        <figure class="photo-card">
+          <div class="photo-wrapper">
+            <img src="images/photo1.jpg" alt="Memory 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="placeholder-box">
+              <span>📷 Photo 1</span>
+              <small>Save as images/photo1.jpg</small>
+            </div>
+          </div>
+          <figcaption>Mom &amp; Dad — Best day ever.</figcaption>
+        </figure>
+
+        <!-- Photo Slot 2 -->
+        <figure class="photo-card">
+          <div class="photo-wrapper">
+            <img src="images/photo2.jpg" alt="Memory 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="placeholder-box">
+              <span>📷 Photo 2</span>
+              <small>Save as images/photo2.jpg</small>
+            </div>
+          </div>
+          <figcaption>One of my favorite memories with you.</figcaption>
+        </figure>
+
+        <!-- Photo Slot 3 -->
+        <figure class="photo-card">
+          <div class="photo-wrapper">
+            <img src="images/photo3.jpg" alt="Memory 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="placeholder-box">
+              <span>📷 Photo 3</span>
+              <small>Save as images/photo3.jpg</small>
+            </div>
+          </div>
+          <figcaption>Always in your corner, Mom.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MORE FAVORITES / NOTES SECTION -->
+    <section class="card notes-section">
+      <div class="section-header">
+        <span class="kicker">FROM THE HEART</span>
+        <h2>Why You Matter</h2>
+      </div>
+      <p>
+        I know I haven't always made things easy, and I hate that I've hurt your feelings. 
+        I'm working every day to do better—not just with words, but by showing up the right way. 
+        Thank you for still being here and for being my mom.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made with love for Mom • mommiesjawn.org</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,270 @@
+/* Reputation Era + Philadelphia Eagles Color Palette */
+:root {
+  --bg-black: #0d0f10;
+  --card-dark: #161a1d;
+  --eagles-green: #004c54;
+  --eagles-green-light: #006d77;
+  --silver: #a5acaf;
+  --gold-accent: #d4af37;
+  --text-main: #f4f4f6;
+  --text-muted: #b0b7bc;
+  --border-subtle: #2b3236;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-black);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header / Hero */
+.hero {
+  background: linear-gradient(135deg, #000000 0%, var(--eagles-green) 100%);
+  border-bottom: 3px solid var(--silver);
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.era-tag {
+  font-family: "Georgia", serif;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  color: var(--silver);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-family: "Georgia", serif;
+  font-size: 3.2rem;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  color: #e0e5e8;
+  max-width: 620px;
+  margin: 0 auto 1.75rem;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.badge {
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid var(--silver);
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Main Container & Cards */
+.container {
+  max-width: 1000px;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.card {
+  background: var(--card-dark);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.section-header {
+  margin-bottom: 1rem;
+}
+
+.kicker {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--silver);
+  margin-bottom: 0.3rem;
+}
+
+.card h2 {
+  font-family: "Georgia", serif;
+  font-size: 1.75rem;
+  color: #ffffff;
+}
+
+/* Everlong Wedding Tribute */
+.wedding-tribute {
+  border-left: 5px solid var(--gold-accent);
+  background: linear-gradient(145deg, #161a1d 0%, #1d2024 100%);
+}
+
+.lyric-box {
+  margin: 1.25rem 0;
+  padding: 1.25rem;
+  background: rgba(0, 0, 0, 0.45);
+  border-left: 3px solid var(--silver);
+  font-family: "Georgia", serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #eaeaea;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-gold {
+  background: var(--gold-accent);
+  color: #0d0f10;
+}
+
+/* Two-Column Grid for Swift & Eagles */
+.grid-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.5rem;
+}
+
+.rep-card {
+  border-top: 4px solid var(--silver);
+}
+
+.eagles-card {
+  border-top: 4px solid var(--eagles-green-light);
+}
+
+.fav-list {
+  margin-top: 1rem;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+}
+
+.fav-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Memories Photo Grid */
+.helper-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 0.4rem;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.photo-card {
+  background: #101315;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.photo-wrapper {
+  width: 100%;
+  height: 230px;
+  position: relative;
+  background: #090b0c;
+}
+
+.photo-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.placeholder-box {
+  display: none;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--silver);
+  border-bottom: 1px dashed var(--border-subtle);
+  text-align: center;
+  padding: 1rem;
+}
+
+.placeholder-box span {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.photo-card figcaption {
+  padding: 0.9rem 1rem;
+  font-size: 0.95rem;
+  color: #dcdcdc;
+  text-align: center;
+}
+
+/* Notes & Footer */
+.notes-section {
+  border-top: 4px solid var(--eagles-green);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 3rem;
+}
+/* Embedded Song Player */
+.video-embed-container {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  margin-top: 1.25rem;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.video-embed-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
