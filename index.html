@@ -5,61 +5,155 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>For Mom | Mommies Jawn</title>
   <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      if (localStorage.getItem("mom-theme") === "dark") {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (_) {}
+  </script>
 </head>
 <body>
+  <nav class="top-nav" aria-label="Page sections">
+    <a class="nav-mark" href="#top" aria-label="Back to top">
+      <span>M</span>
+      <span>J</span>
+    </a>
+    <div class="nav-links">
+      <a href="#music">The song</a>
+      <a href="#favorites">Favorites</a>
+      <a href="#memories">Memories</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="theme-toggle-track" aria-hidden="true">
+          <span class="theme-toggle-thumb"></span>
+        </span>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
+    </div>
+  </nav>
 
   <!-- HERO / WELCOME SECTION -->
-  <header class="hero">
-    <div class="hero-content">
-      <p class="era-tag">THE REPUTATION &amp; BLEED GREEN EDITION</p>
-      <h1>For Mom</h1>
+  <header class="hero" id="top">
+    <div class="hero-copy">
+      <p class="era-tag"><span></span> The Reputation &amp; Bleed Green Edition</p>
+      <h1>For <em>Mom</em></h1>
       <p class="subtitle">
-        A small corner of the internet built just for you—filled with your favorite things, 
+        A small corner of the internet filled with favorite things,
         good memories, and a reminder of how much you're loved.
       </p>
-      <div class="badges">
-        <span class="badge eagles-badge">🦅 Fly Eagles Fly</span>
-        <span class="badge rep-badge">🐍 Reputation Era</span>
-        <span class="badge song-badge">🎸 Mom &amp; Dad's Song</span>
+      <div class="badges" aria-label="Themes">
+        <span class="badge">🦅 Fly Eagles Fly</span>
+        <span class="badge">🐍 Reputation Era</span>
+        <span class="badge">🎸 Everlong</span>
       </div>
     </div>
+    <figure class="hero-photo">
+      <img src="images/508753596_10237089025828225_5267895953291596171_n.jpg" alt="A favorite memory of Mom" loading="eager">
+      <figcaption>With love, always.</figcaption>
+    </figure>
   </header>
 
   <main class="container">
 
     <!-- SPECIAL TRIBUTE: PARENTS' WEDDING SONG ("EVERLONG") -->
-    <section class="card wedding-tribute">
-      <div class="section-header">
-        <span class="kicker">MOM &amp; DAD'S WEDDING SONG</span>
-        <h2>"Everlong" — Foo Fighters</h2>
+    <section class="wedding-tribute" id="music">
+      <div class="tribute-copy">
+        <div class="section-header">
+          <span class="kicker">Mom &amp; Dad's Wedding Song</span>
+          <h2>"Everlong"</h2>
+          <p class="artist">Foo Fighters</p>
+        </div>
+        <p class="tribute-note">
+          The song from Mom &amp; Dad's wedding day. Hit play and listen while you scroll.
+        </p>
+        <blockquote class="lyric-box">
+          “And I wonder, when I sing along with you / If everything could ever feel this real forever.”
+        </blockquote>
       </div>
-      <p class="tribute-note">
-        The song from Mom &amp; Dad's wedding day. Hit play below and listen right here while you scroll.
-      </p>
-      <blockquote class="lyric-box">
-        "And I wonder, when I sing along with you / If everything could ever feel this real forever / 
-        If anything could ever be this good again."
-      </blockquote>
 
-      <!-- FIXED EMBEDDED YOUTUBE PLAYER -->
-      <div class="video-embed-container">
-        <iframe 
-          src="https://www.youtube.com/embed/eBG7P-K-r1Y" 
-          title="Foo Fighters - Everlong" 
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-          allowfullscreen>
-        </iframe>
+      <div class="player-panel">
+        <div class="video-embed-container">
+          <iframe
+            src="https://www.youtube.com/embed/eBG7P-K-r1Y"
+            title="Foo Fighters - Everlong"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- MORE FAVORITE SONGS -->
+    <section class="song-library" aria-labelledby="song-library-title">
+      <div class="favorites-heading">
+        <span class="kicker">More Songs She Loves</span>
+        <h2 id="song-library-title">The Rest of the Playlist</h2>
+      </div>
+
+      <div class="song-grid">
+        <article class="song-card">
+          <div class="song-video">
+            <iframe
+              src="https://www.youtube.com/embed/Qer4QTlNL1g"
+              title="Taylor Swift - Look What You Made Me Do"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="song-details">
+            <span class="kicker">Taylor Swift</span>
+            <h3>Look What You Made Me Do</h3>
+          </div>
+        </article>
+
+        <article class="song-card">
+          <div class="song-video">
+            <iframe
+              src="https://www.youtube.com/embed/X8UR2TFUp8w"
+              title="The Cure - Pictures of You"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="song-details">
+            <span class="kicker">The Cure</span>
+            <h3>Pictures of You</h3>
+          </div>
+        </article>
+
+        <article class="song-card">
+          <div class="song-video">
+            <iframe
+              src="https://www.youtube.com/embed/x3ov9USxVxY"
+              title="Madonna - Ray of Light"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="song-details">
+            <span class="kicker">Madonna</span>
+            <h3>Ray of Light</h3>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- HER FAVORITES: TAYLOR SWIFT (REPUTATION) & EAGLES -->
+    <section class="favorites-heading" id="favorites">
+      <span class="kicker">A Few of Her Favorites</span>
+      <h2>What Mom Loves</h2>
+    </section>
+
     <section class="grid-two">
       <!-- Taylor Swift Card -->
       <div class="card rep-card">
         <div class="section-header">
-          <span class="kicker">CURRENT OBSESSION</span>
-          <h2>🐍 Taylor Swift: Reputation Era</h2>
+          <span class="kicker">Current Obsession</span>
+          <h2><span class="theme-icon">🐍</span> Reputation Era</h2>
         </div>
         <p>
           <em>"Look What You Made Me Do"</em> — Strong, unapologetic, and rising back up 
@@ -75,8 +169,8 @@
       <!-- Philadelphia Eagles Card -->
       <div class="card eagles-card">
         <div class="section-header">
-          <span class="kicker">GAME DAY</span>
-          <h2>🦅 Philadelphia Eagles</h2>
+          <span class="kicker">Game Day</span>
+          <h2><span class="theme-icon">🦅</span> Philadelphia Eagles</h2>
         </div>
         <p>
           Midnight green through and through. Whether it's Sunday kickoff or repping Philly pride, 
@@ -91,49 +185,37 @@
     </section>
 
     <!-- MEMORIES GALLERY (READY FOR YOUR PHOTOS) -->
-    <section class="card memories-section">
+    <section class="card memories-section" id="memories">
       <div class="section-header">
         <span class="kicker">THROUGH THE YEARS</span>
         <h2>Our Favorite Memories</h2>
-        <p class="helper-text">
-          (Drop your chosen photos into the <code>images</code> folder named <code>photo1.jpg</code>, 
-          <code>photo2.jpg</code>, and <code>photo3.jpg</code> and they will automatically appear here.)
-        </p>
       </div>
 
       <div class="photo-grid">
-        <!-- Photo Slot 1 -->
         <figure class="photo-card">
           <div class="photo-wrapper">
-            <img src="images/photo1.jpg" alt="Memory 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="placeholder-box">
-              <span>📷 Photo 1</span>
-              <small>Save as images/photo1.jpg</small>
-            </div>
+            <img src="images/508646991_10237079522310643_5851620086355096441_n.jpg" alt="A favorite family memory" loading="lazy">
           </div>
-          <figcaption>Mom &amp; Dad — Best day ever.</figcaption>
+          <figcaption>A favorite memory.</figcaption>
         </figure>
 
-        <!-- Photo Slot 2 -->
         <figure class="photo-card">
           <div class="photo-wrapper">
-            <img src="images/photo2.jpg" alt="Memory 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="placeholder-box">
-              <span>📷 Photo 2</span>
-              <small>Save as images/photo2.jpg</small>
-            </div>
+            <img src="images/508753596_10237089025828225_5267895953291596171_n.jpg" alt="A favorite family memory" loading="lazy">
           </div>
-          <figcaption>One of my favorite memories with you.</figcaption>
+          <figcaption>One of my favorite moments.</figcaption>
         </figure>
 
-        <!-- Photo Slot 3 -->
         <figure class="photo-card">
           <div class="photo-wrapper">
-            <img src="images/photo3.jpg" alt="Memory 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div class="placeholder-box">
-              <span>📷 Photo 3</span>
-              <small>Save as images/photo3.jpg</small>
-            </div>
+            <img src="images/536836469_10238000239768004_8629325088601781004_n.jpg" alt="A favorite family memory" loading="lazy">
+          </div>
+          <figcaption>Time spent together.</figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <div class="photo-wrapper">
+            <img src="images/669333041_10241450978714321_5238897857290012631_n.jpg" alt="A favorite family memory" loading="lazy">
           </div>
           <figcaption>Always in your corner, Mom.</figcaption>
         </figure>
@@ -159,5 +241,27 @@
     <p>Made with love for Mom • mommiesjawn.org</p>
   </footer>
 
+  <script>
+    const themeToggle = document.querySelector(".theme-toggle");
+    const themeLabel = document.querySelector(".theme-toggle-label");
+
+    function updateThemeButton() {
+      const isDark = document.documentElement.classList.contains("dark");
+      themeToggle.setAttribute("aria-pressed", String(isDark));
+      themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+      themeLabel.textContent = isDark ? "Light" : "Dark";
+    }
+
+    themeToggle.addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      const isDark = document.documentElement.classList.contains("dark");
+      try {
+        localStorage.setItem("mom-theme", isDark ? "dark" : "light");
+      } catch (_) {}
+      updateThemeButton();
+    });
+
+    updateThemeButton();
+  </script>
 </body>
 </html>
